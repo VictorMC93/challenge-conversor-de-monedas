@@ -83,8 +83,6 @@ public class Principal {
                         System.out.println("Error. Ingrese solo códigos de moneda válidos.");
                         break;
                 }
-                //El valor X [Moneda] corresponde al valor final de =>>> y [moneda2]
-                //vuelve al menu
             } catch (InputMismatchException e) {
                 System.out.println("Error. Ingrese un valor numérico válido, saliendo del sistema.");
                 ingreso=7;
